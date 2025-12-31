@@ -1,0 +1,171 @@
+# {{SKILL_NAME}}
+
+[English](README.md) | [中文](README_CN.md)
+
+> {{SHORT_DESCRIPTION_CN}}
+
+---
+
+## 痛点分析
+
+{{PROBLEM_DESCRIPTION_CN}}
+
+### 时间对比
+
+| 操作 | 手动方式 | 使用本 Skill |
+|------|----------|--------------|
+| 操作 1 | X 分钟 | Y 秒 |
+| 操作 2 | X 分钟 | Y 秒 |
+| **总计** | **X 分钟** | **Y 分钟** |
+
+---
+
+## 解决方案
+
+{{SOLUTION_DESCRIPTION_CN}}
+
+```
+输入
+  ↓ 处理
+输出
+```
+
+### 核心特性
+
+- **特性 1**：描述
+- **特性 2**：描述
+- **特性 3**：描述
+
+---
+
+## 环境要求
+
+| 要求 | 说明 |
+|------|------|
+| Claude Code | [claude.ai/code](https://claude.ai/code) |
+| 依赖 1 | 说明 |
+| 依赖 2 | 说明 |
+
+```bash
+# 安装依赖
+pip install package1 package2
+```
+
+---
+
+## 安装方式
+
+### 方式一：Git Clone（推荐）
+
+```bash
+git clone https://github.com/{{GITHUB_USERNAME}}/{{REPO_NAME}}.git
+cp -r {{REPO_NAME}}/skills/{{SKILL_NAME}} ~/.claude/skills/
+```
+
+### 方式二：插件市场
+
+```
+/plugin marketplace add {{GITHUB_USERNAME}}/{{REPO_NAME}}
+/plugin install {{SKILL_NAME}}@{{GITHUB_USERNAME}}/{{REPO_NAME}}
+```
+
+---
+
+## 使用方法
+
+### 自然语言
+
+```
+{{EXAMPLE_PROMPT_1_CN}}
+```
+
+```
+{{EXAMPLE_PROMPT_2_CN}}
+```
+
+### Skill 命令
+
+```
+/{{SKILL_NAME}} [参数]
+```
+
+---
+
+## 工作流程
+
+```
+[1/N] 步骤 1...
+      → 详情
+
+[2/N] 步骤 2...
+      → 详情
+
+[N/N] 最后一步...
+      → ✅ 完成
+```
+
+---
+
+## 完整示例
+
+### 输入
+
+```
+{{EXAMPLE_INPUT_CN}}
+```
+
+### 执行命令
+
+```
+{{EXAMPLE_COMMAND}}
+```
+
+### 执行结果
+
+{{EXAMPLE_RESULT_CN}}
+
+---
+
+## 项目结构
+
+```
+{{REPO_NAME}}/
+├── .claude-plugin/
+│   └── plugin.json
+├── skills/
+│   └── {{SKILL_NAME}}/
+│       ├── SKILL.md
+│       └── scripts/
+├── docs/
+│   └── GUIDE.md
+├── README.md
+├── README_CN.md
+└── LICENSE
+```
+
+---
+
+## 常见问题
+
+**Q: 问题 1？**
+A: 回答 1。
+
+**Q: 问题 2？**
+A: 回答 2。
+
+---
+
+## 许可证
+
+{{LICENSE}} License - 见 [LICENSE](LICENSE)
+
+## 作者
+
+[{{GITHUB_USERNAME}}](https://github.com/{{GITHUB_USERNAME}})
+
+---
+
+## 贡献
+
+- **Issues**：报告 Bug 或提出功能建议
+- **PR**：欢迎贡献代码

@@ -1,0 +1,17 @@
+{
+  "name": "{{SKILL_NAME}}",
+  "version": "1.0.0",
+  "description": "{{DESCRIPTION}}",
+  "author": {
+    "name": "{{GITHUB_USERNAME}}"
+  },
+  "repository": "https://github.com/{{GITHUB_USERNAME}}/{{REPO_NAME}}",
+  "license": "{{LICENSE}}",
+  "keywords": [
+    "{{KEYWORD1}}",
+    "{{KEYWORD2}}",
+    "claude-code",
+    "skill"
+  ],
+  "platforms": ["macos"]
+}

@@ -1,0 +1,171 @@
+# {{SKILL_NAME}}
+
+[English](README.md) | [中文](README_CN.md)
+
+> {{SHORT_DESCRIPTION}}
+
+---
+
+## The Problem
+
+{{PROBLEM_DESCRIPTION}}
+
+### Time Comparison
+
+| Task | Manual | With This Skill |
+|------|--------|-----------------|
+| Task 1 | X min | Y sec |
+| Task 2 | X min | Y sec |
+| **Total** | **X min** | **Y min** |
+
+---
+
+## The Solution
+
+{{SOLUTION_DESCRIPTION}}
+
+```
+Input
+  ↓ Processing
+Output
+```
+
+### Key Features
+
+- **Feature 1**: Description
+- **Feature 2**: Description
+- **Feature 3**: Description
+
+---
+
+## Requirements
+
+| Requirement | Details |
+|-------------|---------|
+| Claude Code | [claude.ai/code](https://claude.ai/code) |
+| Dependency 1 | Description |
+| Dependency 2 | Description |
+
+```bash
+# Install dependencies
+pip install package1 package2
+```
+
+---
+
+## Installation
+
+### Method 1: Git Clone (Recommended)
+
+```bash
+git clone https://github.com/{{GITHUB_USERNAME}}/{{REPO_NAME}}.git
+cp -r {{REPO_NAME}}/skills/{{SKILL_NAME}} ~/.claude/skills/
+```
+
+### Method 2: Plugin Marketplace
+
+```
+/plugin marketplace add {{GITHUB_USERNAME}}/{{REPO_NAME}}
+/plugin install {{SKILL_NAME}}@{{GITHUB_USERNAME}}/{{REPO_NAME}}
+```
+
+---
+
+## Usage
+
+### Natural Language
+
+```
+{{EXAMPLE_PROMPT_1}}
+```
+
+```
+{{EXAMPLE_PROMPT_2}}
+```
+
+### Skill Command
+
+```
+/{{SKILL_NAME}} [arguments]
+```
+
+---
+
+## Workflow
+
+```
+[1/N] Step 1...
+      → Details
+
+[2/N] Step 2...
+      → Details
+
+[N/N] Final step...
+      → ✅ Done
+```
+
+---
+
+## Example
+
+### Input
+
+```
+{{EXAMPLE_INPUT}}
+```
+
+### Command
+
+```
+{{EXAMPLE_COMMAND}}
+```
+
+### Result
+
+{{EXAMPLE_RESULT}}
+
+---
+
+## Project Structure
+
+```
+{{REPO_NAME}}/
+├── .claude-plugin/
+│   └── plugin.json
+├── skills/
+│   └── {{SKILL_NAME}}/
+│       ├── SKILL.md
+│       └── scripts/
+├── docs/
+│   └── GUIDE.md
+├── README.md
+├── README_CN.md
+└── LICENSE
+```
+
+---
+
+## FAQ
+
+**Q: Question 1?**
+A: Answer 1.
+
+**Q: Question 2?**
+A: Answer 2.
+
+---
+
+## License
+
+{{LICENSE}} License - see [LICENSE](LICENSE)
+
+## Author
+
+[{{GITHUB_USERNAME}}](https://github.com/{{GITHUB_USERNAME}})
+
+---
+
+## Contributing
+
+- **Issues**: Report bugs or request features
+- **PRs**: Welcome!
